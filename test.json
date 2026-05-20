@@ -1,0 +1,106 @@
+{
+  "turma": "C3",
+  "ano": "3",
+  "students": [
+    {
+      "nome": "Afonso Cerqueira Teixeira",
+      "grades": [50, 50, 30, 35, 35, 20, 20, 30, 30, 100, 100, 100],
+      "total": 100
+    },
+    {
+      "nome": "Afonso Teixeira Ribeiro",
+      "grades": [50, 50, 30, 35, 14, 16, 20, 27, 30, 100, 79, 93],
+      "total": 90.6
+    },
+    {
+      "nome": "Antónia Machado Clemente",
+      "grades": [50, 50, 30, 28, 35, 20, 20, 3, 30, 100, 93, 100],
+      "total": 97.6
+    },
+    {
+      "nome": "António Miguel Montenegro Fonseca",
+      "grades": [50, 50, 30, 29, 35, 20, 20, 30, 30, 100, 93, 100],
+      "total": 97.6
+    },
+    {
+      "nome": "David Alves Amorim Sampaio Faria",
+      "grades": [50, 50, 24, 28, 15, 20, 20, 30, 18, 100, 57.5, 72],
+      "total": 83.5
+    },
+    {
+      "nome": "Eduarda Machado Belchior",
+      "grades": [50, 50, 30, 28, 35, 16, 20, 10, 12, 100, 93, 64],
+      "total": 75.6
+    },
+    {
+      "nome": "Eduardo Filipe Dias Soares",
+      "grades": [50, 50, 30, 29, 35, 16, 20, 29, 30, 100, 93, 93],
+      "total": 95.3
+    },
+    {
+      "nome": "Francisco Pereira Gonçalves",
+      "grades": [50, 50, 30, 28, 35, 2, 20, 30, 30, 100, 43, 100],
+      "total": 97.6
+    },
+    {
+      "nome": "Gonçalo de Sousa Carvalhais Marinho",
+      "grades": [50, 50, 30, 28, 35, 20, 20, 35, 30, 100, 93, 100],
+      "total": 97.6
+    },
+    {
+      "nome": "João Tomás da Silva Soares",
+      "grades": [50, 50, 30, 28, 35, 20, 20, 30, 30, 100, 93, 100],
+      "total": 97.6
+    },
+    {
+      "nome": "Lorenzo Martins de Almeida",
+      "grades": [],
+      "total": null
+    },
+    {
+      "nome": "Madalena Dinis Cerqueira Barros",
+      "grades": [50, 50, 30, 28, 35, 20, 20, 29, 18, 100, 93, 84],
+      "total": 93.3
+    },
+    {
+      "nome": "Mariana Costa Magalhães Briga Rei",
+      "grades": [40, 50, 30, 35, 35, 20, 20, 29, 30, 90, 100, 94],
+      "total": 96.3
+    },
+    {
+      "nome": "Matias Amial Trigo Fernandes",
+      "grades": [50, 60, 30, 28, 35, 20, 8, 24, 30, 100, 93, 94],
+      "total": 95.6
+    },
+    {
+      "nome": "Melanie Ferraz Queirós",
+      "grades": [50, 50, 30, 21, 35, 20, 20, 20, 6, 100, 86, 56],
+      "total": 84
+    },
+    {
+      "nome": "Nathan Semeniuk",
+      "grades": [50, 50, 30, 35, 35, 20, 20, 27, 6, 100, 100, 73],
+      "total": 71.3
+    },
+    {
+      "nome": "Santiago Ferreira Magalhães",
+      "grades": [50, 50, 20, 35, 14, 14, 20, 29, 0, 100, 79, 35],
+      "total": 71.3
+    },
+    {
+      "nome": "Sofia Pereira Ferreira",
+      "grades": [50, 50, 20, 28, 35, 20, 20, 10, 30, 100, 93, 40],
+      "total": 94.3
+    },
+    {
+      "nome": "Teresa Morais Alves",
+      "grades": [50, 50, 30, 21, 35, 10, 10, 30, 30, 100, 93, 100],
+      "total": 97.6
+    },
+    {
+      "nome": "Vandeison de França Barbosa Junior",
+      "grades": [50, 50, 30, 28, 35, 16, 25, 17, 29, 100, 93, 82],
+      "total": 91.6
+    }
+  ]
+}

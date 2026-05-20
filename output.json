@@ -1,0 +1,348 @@
+{
+  "turma": "C3",
+  "ano": "3º",
+  "students": [
+    {
+      "nome": "Afonso Cerqueira Teixeira",
+      "grades": [
+        50,
+        30,
+        35,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        100,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Afonso Teixeira Ribeiro",
+      "grades": [
+        50,
+        30,
+        35,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        100,
+        93,
+        90.6
+      ],
+      "total": 90.6
+    },
+    {
+      "nome": "Antônia Machado Clemente",
+      "grades": [
+        50,
+        30,
+        35,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        100,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Antônio Miguel Montenegro Fonseca",
+      "grades": [
+        50,
+        30,
+        35,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        100,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "David Alves Amombar Sãofa",
+      "grades": [
+        50,
+        24,
+        30,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        91,
+        93,
+        82.5
+      ],
+      "total": 82.5
+    },
+    {
+      "nome": "Eduardo Machado Belchior",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Eduardo Filipe Dias Soares",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        95.3
+      ],
+      "total": 95.3
+    },
+    {
+      "nome": "Gonciara Pereira Gonçalves",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "João de Sousa Carvalho Martins",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "João Tomás da Silva Soares",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Liliane Martins de Almeida",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Madalena Dias Cerqueira Barros",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Matías Amial Trigo Fernandes",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        94,
+        95.6
+      ],
+      "total": 95.6
+    },
+    {
+      "nome": "Melanie Ferraz Queirós",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Nathan Sermeniuk",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Santiago Ferreira Magalhães",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Sofia Pereira Ferreira",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        97.6
+      ],
+      "total": 97.6
+    },
+    {
+      "nome": "Tereza Morais Alves",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        91.6
+      ],
+      "total": 91.6
+    },
+    {
+      "nome": "Vandelson de França Barbosa Junior",
+      "grades": [
+        50,
+        30,
+        20,
+        35,
+        20,
+        20,
+        30,
+        30,
+        100,
+        93,
+        93,
+        91.6
+      ],
+      "total": 91.6
+    }
+  ]
+}
